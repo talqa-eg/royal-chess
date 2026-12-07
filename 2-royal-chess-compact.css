@@ -1,0 +1,12 @@
+/* Compact online layout: guest card first on phones and small frames.
+   Full layout (with the explainer) stays on wide screens. */
+@media (max-width: 700px) {
+  .rc-online { display: flex; flex-direction: column; padding-top: 10px; padding-bottom: 20px; }
+  .rc-online > h1 { order: 0; font-size: 1.2rem; margin: 0 0 4px; }
+  .rc-online > .rc-online-lead { order: 1; margin: 0 0 10px; font-size: .88rem; }
+  .rc-online > .rc-online-steps { display: none; }
+  .rc-online > .rc-guest-card { order: 2; }
+  .rc-online > .rc-online-card:not(.rc-guest-card) { order: 3; }
+  .rc-online > .rc-linkbtn { order: 4; }
+  .rc-online-card { padding: 10px; gap: 8px; }
+}
