@@ -63,7 +63,7 @@ var rn="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",xe="abcdefgh",
     </header>
     <main id="view" class="rc-main"></main>
     <footer class="rc-footer">
-      <span>ROYAL CHESS \xB7 ${a("\u0627\u0644\u0645\u0631\u062D\u0644\u0629 \u0627\u0644\u0623\u0648\u0644\u0649: \u0627\u0644\u0645\u0648\u0642\u0639 \u0648\u0627\u0644\u0623\u0643\u0627\u062F\u064A\u0645\u064A\u0629 \u0648\u0627\u0644\u0623\u0644\u063A\u0627\u0632","Stage 1: web app, academy, puzzles")}</span>
+      <span>ROYAL CHESS \xB7 ${a("\u0627\u0644\u0645\u0648\u0642\u0639 \u0648\u0627\u0644\u0623\u0643\u0627\u062F\u064A\u0645\u064A\u0629 \u0648\u0627\u0644\u0623\u0644\u063A\u0627\u0632 \u0648\u0627\u0644\u0644\u0639\u0628 \u0623\u0648\u0646\u0644\u0627\u064A\u0646","Web app, academy, puzzles and online play")}</span>
       <span>${a("\u062A\u062D\u0644\u064A\u0644 \u0627\u0644\u0645\u062D\u0631\u0643 \u0644\u064A\u0633 \u062D\u0643\u0645\u064B\u0627 \u0631\u0633\u0645\u064A\u064B\u0627 \u0639\u0644\u0649 \u062C\u0648\u062F\u0629 \u0627\u0644\u0644\u0627\u0639\u0628","Engine analysis is not an official judgment of player quality")}</span>
     </footer>`,h("#lang-toggle").addEventListener("click",()=>{_({lang:x.lang==="ar"?"en":"ar"}),H(),S()}),Ze()}Q("/online",ke);Q("/home",n=>{let e=ne(),t=Gt();n.innerHTML=`
     <section class="rc-hero">
