@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROYAL CHESS — الكود المصدري والتراخيص / Source and licences</title>
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="stylesheet" href="2-royal-chess-style3.css">
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; background: #0b0b0d; color: #e9e4d8;
+      font-family: "Cairo", system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.75; font-size: 16px;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+    h1 { font-size: 1.45rem; color: #e7c873; margin: 0 0 6px; }
+    h2 { font-size: 1.1rem; color: #e7c873; margin: 32px 0 8px; }
+    p, li { color: #ded7c7; }
+    a { color: #f0d38a; }
+    code, .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: .86em; word-break: break-all; direction: ltr; unicode-bidi: embed;
+    }
+    .ltr { direction: ltr; text-align: left; }
+    .dl {
+      display: block; margin: 14px 0 6px; padding: 14px 16px; border-radius: 12px;
+      border: 1px solid rgba(231, 200, 115, .45); background: rgba(231, 200, 115, .07);
+      text-decoration: none; color: #f6e7bd;
+    }
+    .dl strong { display: block; font-size: 1rem; }
+    .dl span { display: block; font-size: .82rem; color: #b9b1a0; margin-top: 4px; }
+    ul { padding-inline-start: 22px; }
+    .back { display: inline-block; margin-top: 30px; color: #b9b1a0; }
+    hr { border: 0; border-top: 1px solid rgba(255,255,255,.1); margin: 30px 0; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>الكود المصدري والتراخيص · Source code and licences</h1>
+  <p>
+    ROYAL CHESS بيشتغل بمحرك <strong>Stockfish</strong> محوَّل إلى JavaScript
+    (الملف <span class="mono">stockfish.js</span>). Stockfish برنامج حر تحت رخصة
+    GNU GPL الإصدار 3، والكود المصدري للنسخة اللي اللعبة بتشغلها متاح للتنزيل من
+    هنا. مفيش أي تعديل على ملف المحرك.
+  </p>
+  <p class="ltr">
+    ROYAL CHESS plays its computer opponents with <strong>Stockfish</strong>,
+    compiled to JavaScript and shipped as <span class="mono">stockfish.js</span>.
+    Stockfish is free software under the GNU General Public License version 3.
+    The corresponding source for the exact build this game ships is available
+    for download below. The engine file is unmodified.
+  </p>
+
+  <h2>تنزيل الكود المصدري · Download the source</h2>
+  <a class="dl" href="https://github.com/talqa-eg/royal-chess/releases/download/engine-source-10.0.2/ROYAL-CHESS-engine-source.tar.gz">
+    <strong>ROYAL-CHESS-engine-source.tar.gz</strong>
+    <span class="mono">SHA-256 733efdd97eb0fe41ee25cfa268838dfda399a07bbc56f0a017a2b282b023462a</span>
+    <span>751,942 bytes</span>
+    <span>المحرك كامل + ملفات البناء + الرخص · full engine source, build files and licences</span>
+  </a>
+  <p class="ltr">
+    Inside the archive: the complete source tree of the wrapper project at the
+    exact commit the published engine was built from (C++ sources of
+    Multi-Variant Stockfish 10, <span class="mono">src/Makefile</span>,
+    <span class="mono">build.sh</span>, <span class="mono">preamble.js</span>,
+    <span class="mono">Copying.txt</span>), the exact published npm package the
+    shipped file was taken from, the GPLv3 text, both font licences, and a
+    provenance note with hashes and rebuild instructions.
+  </p>
+  <p class="ltr">
+    Plain-text version of this notice: <a href="NOTICE.txt">NOTICE.txt</a>.
+    Repository: <a href="https://github.com/talqa-eg/royal-chess" rel="noopener">github.com/talqa-eg/royal-chess</a>.
+  </p>
+
+  <hr>
+
+  <h2>من أين جاء المحرك · Where the engine came from</h2>
+  <ul>
+    <li class="ltr">Project: Multi-Variant Stockfish 10, Daniel Dugovic's fork of
+      official-stockfish/Stockfish, wrapped by
+      <a href="https://github.com/niklasf/stockfish.js" rel="noopener">niklasf/stockfish.js</a>
+      and compiled with Emscripten by Niklas Fiekas.</li>
+    <li class="ltr">Exact revision:
+      <a href="https://github.com/niklasf/stockfish.js/tree/e105072e84cf8ee5dd5219e2c5be29c3b8bf8a5a" rel="noopener">
+      commit e105072e84cf8ee5dd5219e2c5be29c3b8bf8a5a</a> (2019-08-15, npm gitHead
+      for stockfish.js 10.0.2).</li>
+    <li class="ltr">Downloaded as: npm package
+      <span class="mono">stockfish.js@10.0.2</span>,
+      <span class="mono">https://registry.npmjs.org/stockfish.js/-/stockfish.js-10.0.2.tgz</span>,
+      tarball SHA-1 <span class="mono">c8206aa3b0290171ace52b463a74112ea1f83989</span>.</li>
+    <li class="ltr">Shipped file: <span class="mono">stockfish.js</span>,
+      1,579,948 bytes, asm.js build for a Web Worker, SHA-256
+      <span class="mono">723fda70117bfa8d5053a7bc4ae50cdc96dc9e3fd41b57627e4dfa0a0025957a</span>,
+      byte-identical to the file in that npm package. It reports itself over UCI as
+      <span class="mono">Stockfish 2019-08-15 Multi-Variant</span>.</li>
+    <li class="ltr">Rebuild: extract the source archive, install Emscripten, run
+      <span class="mono">./build.sh</span> (it runs
+      <span class="mono">make COMP=emscripten ARCH=js</span> in
+      <span class="mono">src/</span> and concatenates
+      <span class="mono">preamble.js</span> with the result).</li>
+  </ul>
+
+  <h2>الخطوط · Fonts</h2>
+  <p class="ltr">
+    Cairo (Copyright 2009 The Cairo Project Authors) and Cinzel (Copyright 2020
+    The Cinzel Project Authors) are used under the SIL Open Font License 1.1.
+    Both licence texts are inside the archive above.
+  </p>
+
+  <a class="back" href="./">← رجوع للعبة · Back to the game</a>
+</main>
+</body>
+</html>
