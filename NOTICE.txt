@@ -6,7 +6,7 @@ and shipped as stockfish.js. Stockfish is free software under the GNU General
 Public License version 3. The corresponding source for the exact build this game
 ships is available here:
 
-  https://talqa-eg.github.io/royal-chess/ROYAL-CHESS-engine-source.tar.gz
+  https://github.com/talqa-eg/royal-chess/releases/download/engine-source-10.0.2/ROYAL-CHESS-engine-source.tar.gz
 
 That archive contains:
   engine-source/stockfish.js-10.0.2-source-e105072.tar.gz
