@@ -9,6 +9,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon-192.png" sizes="192x192">
   <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="license" href="SOURCE.html">
   <link rel="stylesheet" href="2-royal-chess-style3.css">
   <link rel="stylesheet" href="2-royal-chess-compact.css">
 </head>
@@ -21,6 +22,39 @@
     <noscript>ROYAL CHESS needs JavaScript enabled.</noscript>
   </div>
   <script type="module" src="app.js"></script>
+
+  <script>
+  /* GPLv3: keep a link to the engine source and licences in the game footer.
+     The page itself is SOURCE.html; nothing else is changed. */
+  (function () {
+    var LABEL = 'الكود المصدري والتراخيص (GPLv3) · Source & licences';
+    var pending = false;
+    function add() {
+      var footers = document.querySelectorAll('.rc-footer');
+      for (var i = 0; i < footers.length; i++) {
+        var f = footers[i];
+        if (f.querySelector('a[data-rc-source]')) continue;
+        var span = document.createElement('span');
+        var a = document.createElement('a');
+        a.setAttribute('data-rc-source', '1');
+        a.setAttribute('href', 'SOURCE.html');
+        a.textContent = LABEL;
+        a.style.color = 'inherit';
+        a.style.textDecoration = 'underline';
+        span.appendChild(a);
+        f.appendChild(span);
+      }
+    }
+    function schedule() {
+      if (pending) return;
+      pending = true;
+      setTimeout(function () { pending = false; add(); }, 60);
+    }
+    try {
+      add();
+      new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true });
+    } catch (e) {}
+  })();
+  </script>
 </body>
 </html>
-
